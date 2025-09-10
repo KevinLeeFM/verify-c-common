@@ -1,0 +1,8 @@
+cd build
+cmake \
+    -DSEA_LINK=llvm-link-14 \
+    -DCMAKE_C_COMPILER=clang-14 \
+    -DCMAKE_CXX_COMPILER=clang++-14 \
+    -DSEAHORN_ROOT=~/seahorn/ \
+    -Daws-c-common_DIR=/home/k323lee/verify-c-common/aws-c-common/cmake ../ -GNinja
+ninja
